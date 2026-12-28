@@ -2,6 +2,8 @@
 
 基於 [ChibaRie/obsidian-prism-themes-orca](https://github.com) 修改的 **Orca Agent Chat 高對比跳色主題**（特別優化 `My Prism · 深空黑曜 (Custom)`）。
 
+![主題實際預覽](preview.png)
+
 ## 視覺特色（Agent Chat 專屬調色）
 * **粗體重點**：暖金黃色 (`#f5a742`)，一眼抓出段落重點
 * **行內程式碼**：薄荷綠文字 (`#7fd88f`) 搭配深灰獨立底框 (`#1e1e1e`)
