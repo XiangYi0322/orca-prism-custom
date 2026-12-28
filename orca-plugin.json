@@ -1,0 +1,38 @@
+{
+    "manifestVersion":  2,
+    "id":  "my-prism-themes",
+    "name":  "My Prism Theme (Custom)",
+    "version":  "1.0.0",
+    "execution":  "data",
+    "license":  "GPL-3.0-only",
+    "author":  {
+                   "name":  "XiangYi0322 (Based on ChibaRie/obsidian-prism-themes-orca)",
+                   "url":  "https://github.com"
+               },
+    "description":  "高對比跳色版 Obsidian Prism 主題（暖金黃粗體＋薄荷綠程式碼＋清晰表格框線）",
+    "engines":  {
+                    "orca":  "\u003e=1.4.254"
+                },
+    "capabilities":  [
+
+                     ],
+    "contributes":  {
+                        "themes":  [
+                                       {
+                                           "id":  "my-prism-obsidian",
+                                           "title":  "My Prism · 深空黑曜 (Custom)",
+                                           "path":  "themes/prism-obsidian.json"
+                                       }
+                                   ],
+                        "terminalThemes":  [
+                                               {
+                                                   "id":  "my-prism-obsidian",
+                                                   "title":  "My Prism · 深空黑曜 (Custom)",
+                                                   "path":  "terminal/prism-obsidian.json"
+                                               }
+                                           ]
+                    },
+    "icon":  "icon.png",
+    "repository":  "https://github.com",
+    "homepage":  "https://github.com"
+}
